@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "kpstheoff",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "a17e1cee-6f7c-4354-b822-d4a21cec5227",
+			"database_name": "kpstheoff"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
